@@ -125,7 +125,8 @@
           "tr": "Tümü",
           "en": "View all",
           "ar": "عرض الكل"
-        }
+        },
+        "logoimg": ""
       },
       "version": "1.1.0",
       "icon": "shopping_cart",
@@ -142,7 +143,7 @@
         "gradient": "linear-gradient(135deg, #121212 0%, #26262B 60%, #34343A 130%)",
         "glow1": "#FF3B30",
         "glow2": "#F3F3F3",
-        "btnbg": "#B8231B",
+        "btnbg": "#FF3B30",
         "btncolor": "#FFFFFF",
         "badge": {
           "tr": "Yeni ürünler",
@@ -855,7 +856,8 @@
         "bgcolor": "var(--mx-site-surface, #ffffff)",
         "pillhover": "#2196f3",
         "border_radius": "24px",
-        "max": "1200px"
+        "max": "1200px",
+        "pillbg": "#ffffff"
       },
       "version": "1.0.1",
       "icon": "bolt",
@@ -1389,7 +1391,46 @@
         "keyframesSlideinFromTransform": {
           "tr": "\r\n        @keyframes slideIn {\r\n          from { transform: translateX(100%); opacity: 0; }\r\n          to { transform: translateX(0); opacity: 1; }\r\n        }\r\n      ",
           "en": "\r\n        @keyframes slideIn {\r\n          from { transform: translateX(100%); opacity: 0; }\r\n          to { transform: translateX(0); opacity: 1; }\r\n        }\r\n      "
-        }
+        },
+        "max": "1200px",
+        "baslik": "",
+        "para": "₺",
+        "urunlerUrl": "urunler",
+        "karsilastirDugme": false,
+        "karsilastirUrl": "",
+        "mxv_hata": {
+          "tr": "Favoriler hesabınızla eşitlenemedi. Liste bu cihazda duruyor.",
+          "en": "Favourites could not be synced with your account. The list is kept on this device."
+        },
+        "mxv_yogun": {
+          "tr": "Çok fazla istek gönderildi; eşitleme biraz sonra yeniden denenecek.",
+          "en": "Too many requests; syncing will be retried shortly."
+        },
+        "mxv_ag": {
+          "tr": "Bağlantı kurulamadı; favoriler şimdilik yalnız bu cihazda.",
+          "en": "Could not connect; favourites are on this device only for now."
+        },
+        "mxv_devre_disi": {
+          "tr": "Bu sitede hesap eşitlemesi etkin değil; favorileriniz yalnız bu cihazda saklanır.",
+          "en": "Account sync is not enabled on this site; your favourites are stored on this device only."
+        },
+        "mxv_misafir": {
+          "tr": "Giriş yaparsanız favorileriniz hesabınıza kaydedilir ve tüm cihazlarınızda görünür.",
+          "en": "Sign in to save your favourites to your account and see them on all your devices."
+        },
+        "mxv_esitlendi": {
+          "tr": "Favorileriniz hesabınızla eşitlendi.",
+          "en": "Your favourites are synced with your account."
+        },
+        "yuvarlak": "14px",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 64%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "uyari": "var(--mx-site-danger, #c62828)"
       },
       "veri": {
         "statik": true,
@@ -2543,7 +2584,9 @@
           "tr": "Güvenli alışveriş",
           "en": "Secure shopping",
           "ar": "تسوق آمن"
-        }
+        },
+        "kuponAlani": false,
+        "demoKuponlar": ""
       },
       "data": [],
       "category": "e-commerce",
@@ -3713,7 +3756,9 @@
           "en": "Clear filters",
           "ar": "مسح عوامل التصفية"
         },
-        "urlState": true
+        "urlState": true,
+        "favoriDugme": false,
+        "favcolor": "#e53935"
       },
       "data": [],
       "veri": {
@@ -5352,7 +5397,12 @@
           "tr": "Bu ürün için açıklama eklenmemiş.",
           "en": "No description added for this product.",
           "ar": "لم تتم إضافة وصف لهذا المنتج."
-        }
+        },
+        "favoriDugme": false,
+        "karsilastirDugme": false,
+        "karsilastirUrl": "",
+        "fiyatAlarmDugme": false,
+        "favcolor": "#e53935"
       },
       "data": [],
       "veri": {
